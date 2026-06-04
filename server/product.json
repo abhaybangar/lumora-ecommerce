@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Lumora Vitamin C Face Serum",
+    "description": "Brightening serum with Vitamin C for glowing and healthy skin.",
+    "price": 599,
+    "imageUrl": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600"
+  },
+  {
+    "name": "Lumora Daily Sunscreen SPF 50",
+    "description": "Lightweight broad spectrum sunscreen for daily UV protection.",
+    "price": 499,
+    "imageUrl": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600"
+  },
+  {
+    "name": "Lumora Hydrating Face Wash",
+    "description": "Gentle cleanser that refreshes skin and removes impurities.",
+    "price": 349,
+    "imageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600"
+  },
+  {
+    "name": "Lumora Night Repair Cream",
+    "description": "Rich overnight cream for hydration and skin recovery.",
+    "price": 699,
+    "imageUrl": "https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600"
+  },
+  {
+    "name": "Lumora Aloe Vera Gel",
+    "description": "Cooling aloe gel to calm and hydrate skin naturally.",
+    "price": 249,
+    "imageUrl": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600"
+  },
+  {
+    "name": "Lumora Matte Moisturizer",
+    "description": "Oil-free moisturizer with a smooth matte finish.",
+    "price": 449,
+    "imageUrl": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=600"
+  },
+  {
+    "name": "Lumora Rose Water Mist",
+    "description": "Refreshing face mist with rose extracts for hydration.",
+    "price": 299,
+    "imageUrl": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"
+  },
+  {
+    "name": "Lumora Charcoal Face Mask",
+    "description": "Deep cleansing charcoal mask for pores and excess oil.",
+    "price": 399,
+    "imageUrl": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=600"
+  },
+  {
+    "name": "Lumora Niacinamide Serum",
+    "description": "Smoothens texture and controls excess oil.",
+    "price": 649,
+    "imageUrl": "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=600"
+  },
+  {
+    "name": "Lumora Lip Hydration Balm",
+    "description": "Soft moisturizing balm for dry lips.",
+    "price": 199,
+    "imageUrl": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600"
+  },
+  {
+    "name": "Lumora Under Eye Cream",
+    "description": "Hydrating eye cream to reduce puffiness.",
+    "price": 549,
+    "imageUrl": "https://images.unsplash.com/photo-1619451334792-150fd785ee74?w=600"
+  },
+  {
+    "name": "Lumora Green Tea Toner",
+    "description": "Refreshing toner with green tea antioxidants.",
+    "price": 399,
+    "imageUrl": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=600"
+  },
+  {
+    "name": "Lumora Glow Clay Mask",
+    "description": "Detoxifying clay mask for brighter skin.",
+    "price": 479,
+    "imageUrl": "https://images.unsplash.com/photo-1526947425960-945c6e72858f?w=600"
+  },
+  {
+    "name": "Lumora Body Lotion",
+    "description": "Smooth lightweight lotion for everyday hydration.",
+    "price": 429,
+    "imageUrl": "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"
+  },
+  {
+    "name": "Lumora Vitamin E Moisturizer",
+    "description": "Deep moisturizing cream enriched with Vitamin E.",
+    "price": 529,
+    "imageUrl": "https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?w=600"
+  },
+  {
+    "name": "Lumora SPF Lip Care",
+    "description": "Lip balm with SPF for sun protection.",
+    "price": 229,
+    "imageUrl": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"
+  },
+  {
+    "name": "Lumora Overnight Glow Mask",
+    "description": "Hydrating sleeping mask for glowing skin by morning.",
+    "price": 799,
+    "imageUrl": "https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?w=600"
+  },
+  {
+    "name": "Lumora Gentle Scrub",
+    "description": "Exfoliating scrub for smoother skin texture.",
+    "price": 379,
+    "imageUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600"
+  },
+  {
+    "name": "Lumora Face Oil",
+    "description": "Nourishing botanical face oil for radiant skin.",
+    "price": 649,
+    "imageUrl": "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=600"
+  },
+  {
+    "name": "Lumora Brightening Day Cream",
+    "description": "Daily cream with hydration and glow boost.",
+    "price": 589,
+    "imageUrl": "https://images.unsplash.com/photo-1625772452859-1c03d5bf1137?w=600"
+  }
+]

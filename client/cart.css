@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background:
+        linear-gradient(135deg, #f0ddc4, #ffe9e97a);
+    color: #111;
+    min-height: 100vh;
+}
+
+/* container */
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: auto;
+    padding: 35px 20px;
+    /* reserve space for fixed footer */
+    padding-bottom: 180px;
+    /* make main area scrollable so footer remains visible */
+    max-height: calc(100vh - 120px);
+    overflow: auto;
+}
+
+/* heading */
+h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 28px;
+    color: #111;
+}
+
+/* cart card */
+.cart-item {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    background:
+        rgb(245, 240, 234);
+
+
+    padding: 22px;
+    margin-bottom: 18px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 24px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s ease;
+}
+
+.cart-item:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* image */
+.cart-item img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 16px;
+
+    box-shadow:
+        0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* info */
+.cart-info {
+    flex: 1;
+}
+
+.cart-info h3 {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #111;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #16a34a;
+    margin-bottom: 14px;
+}
+
+/* qty box */
+.qty-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    width: 130px;
+    padding: 10px 14px;
+
+    background: #fafafa;
+
+    border-radius: 14px;
+
+    box-shadow:
+        inset 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* qty buttons */
+.qty-box button {
+    width: 1px;
+
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+
+    color: #111;
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+    outline: none;
+
+    transition: 0.12s ease;
+}
+
+.qty-box button:hover {
+    background: rgba(0,0,0,0.04);
+    transform: translateY(-1px);
+}
+
+.qty-box button:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+/* qty number */
+.qty-box span {
+    font-size: 16px;
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* remove */
+.remove {
+    margin-left: 20px;
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #ec3a3a;
+    cursor: pointer;
+
+    padding: 8px 14px;
+    border-radius: 10px;
+
+    transition: 0.25s;
+}
+
+.remove:hover {
+    background: #fff1f2;
+    color: #dc2626;
+}
+
+/* mobile */
+@media(max-width:768px) {
+
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .cart-item img {
+        width: 100%;
+        height: 220px;
+    }
+
+    .qty-box {
+        margin-top: 12px;
+    }
+}
+
+
+#delete {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 18px 10px;
+    pointer-events: auto;
+    z-index: 60;
+    background: rgba(216, 174, 134, 0.95);
+    backdrop-filter: blur(14px);
+    border-radius: 30px;
+}
+
+.payInfo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    padding: 12px 18px;
+    border-radius: 12px;
+
+    width: 90%;
+    max-width: 520px;
+}
+
+.payInfo .total {
+    font-size: 16px;
+    color: #000000;
+    font-weight: 600;
+}
+
+.payInfo .amount {
+    font-size: 20px;
+    font-weight: 800;
+    color: #111827;
+
+    padding: 8px 14px;
+
+}
+
+footer button {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    width: 220px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+footer button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
+}
+
+@media(max-width:480px) {
+    .payInfo {
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px;
+        width: 95%;
+    }
+
+    footer button {
+        width: 90%;
+    }
+}
